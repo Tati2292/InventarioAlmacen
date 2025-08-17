@@ -1,0 +1,4 @@
+com\senasoft\jdbc\DB.class
+com\senasoft\web\ProductoServlet.class
+com\senasoft\model\Producto.class
+com\senasoft\dao\ProductoDAO.class
